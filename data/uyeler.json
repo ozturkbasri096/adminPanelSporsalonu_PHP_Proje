@@ -1,0 +1,20 @@
+[
+    {
+        "id": "uye_6755a1b2c01",
+        "ad_soyad": "Ahmet Yılmaz",
+        "telefon": "05551234567",
+        "paket": "3 Aylık",
+        "ucret": 2400,
+        "durum": "Aktif",
+        "kayit_tarihi": "2026-12-01"
+    },
+    {
+        "id": "uye_6b1c60cd71f0e",
+        "ad_soyad": "Basri Öztürk",
+        "telefon": "05354705714",
+        "paket": "1 Aylık",
+        "ucret": 1000,
+        "durum": "Aktif",
+        "kayit_tarihi": "2026-12-11"
+    }
+]
